@@ -24,3 +24,10 @@ Thumbs.db
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+# Local test cache, backups and patches
+.pytest_cache/
+.coverage
+*.patch
+*.tmp
+*.bak
+.env
