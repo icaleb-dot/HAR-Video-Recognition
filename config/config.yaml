@@ -24,6 +24,23 @@ video:
   horizontal_flip_prob: 0.5
   brightness_jitter: 0.15
   contrast_jitter: 0.15
+model:
+  name: r3d_18            # cnn_pool | cnn_rnn | r3d_18 (ver src/models/README.md)
+  pretrained: true        # ImageNet (2D) / Kinetics-400 (r3d_18); descarga pesos la primera vez
+  dropout: 0.3
+  freeze_backbone: false  # true: solo se entrena la cabeza (cabeza lineal / RNN)
+  cnn_pool:
+    backbone: resnet18    # resnet18 | resnet34 | resnet50 | mobilenet_v3_small | efficientnet_b0
+    pooling: mean         # mean | max
+  cnn_rnn:
+    backbone: resnet18
+    rnn_type: gru         # gru | lstm
+    hidden_size: 256
+    num_layers: 1
+    bidirectional: false
+    rnn_dropout: 0.0      # solo si num_layers >= 2
+  r3d_18:
+    unfreeze_layers: []   # con freeze_backbone: true, p. ej. [layer4] para fine-tuning parcial
 training:
   batch_size: 4
   num_workers: 2
