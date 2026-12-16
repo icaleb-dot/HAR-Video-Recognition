@@ -40,7 +40,7 @@ HAR-Video-Recognition/
 │   │   └── test_pipeline.py     # Prueba rápida (smoke test) del contrato de datos
 │   ├── models/                  # Arquitecturas (Baseline CNN+RNN, R3D-18, etc.)
 │   ├── training/                # Loop de entrenamiento, early stopping y checkpoints
-│   └── evaluation/              # Métricas en test, matriz de confusión y análisis
+│   └── evaluation/              # Métricas en test, matriz de confusión, gráficas y UI (Tkinter)
 ├── requirements.txt
 ├── docs/
 │   └── integrante-1-datos-infraestructura.md
@@ -118,7 +118,7 @@ test_loader = dataloaders["test"]
 - **Integrante 1 (Datos e Infraestructura):** `src/data/`, `config/config.yaml`, documentación e integración de PRs.
 - **Integrante 2 (Arquitecturas de Modelos):** `src/models/` (baseline CNN+RNN/Pooling y modelos 3D como `r3d_18`).
 - **Integrante 3 (Entrenamiento y Experimentos):** `src/training/`, `checkpoints/` y ablaciones en `experiments/`.
-- **Integrante 4 (Evaluación e Interfaz):** `src/evaluation/`, `results/` (métricas/gráficas) y demo de inferencia con `gradio`.
+- **Integrante 4 (Evaluación e Interfaz):** `src/evaluation/`, `results/` (métricas/gráficas) y ventana minimalista de inferencia con `tkinter` (`src/evaluation/app_ui.py`).
 
 Trabajar en ramas separadas (`feat/data-infra`, `feat/models`, `feat/training`, `feat/evaluation-ui`) y abrir Pull Requests hacia `main`. Nunca subir archivos de `data/`, `checkpoints/` ni resultados generados en `results/`.
 

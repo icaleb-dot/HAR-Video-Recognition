@@ -26,8 +26,8 @@ PyYAML
 # Dataset management (optional)
 huggingface_hub
 
-# Interactive application (future inference interface)
-gradio
+# Image preview for minimalist desktop UI (tkinter)
+Pillow
 
 # Development
 ipykernel

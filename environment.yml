@@ -18,6 +18,6 @@ dependencies:
       - tqdm
       - PyYAML
       - huggingface_hub
-      - gradio
+      - Pillow
       - ipykernel
       - jupyter
